@@ -1,0 +1,503 @@
+body
+{
+	margin: 0;
+	background-color: black;
+	background-size: cover;
+	overflow: hidden;
+}
+
+#triunearea
+{
+	position: absolute;
+	top: 1.86%;
+	left: 0px;
+	opacity: 1;
+	height: 94%;
+	width: 50%;
+}
+
+#triunebase
+{
+	position: absolute;
+	object-fit: contain;
+	width: 100%;
+	height: 100%;
+	z-index: 0;
+}
+
+.triangle
+{
+	position: absolute;
+	object-fit: contain;
+	width: 100%;
+	height: 64%;
+	z-index: 1;
+	top: 18%;
+	opacity: 0;
+}
+
+.arrow
+{
+	position: absolute;
+	z-index: 1;
+	top: 47.91%;
+	left: 19.792%;
+	width: 60.417%;
+}
+
+.boxright
+{
+	left: 51%;
+	top: 5%;
+	width: 44%;
+	height: 70%;
+	border: 0.42vw solid #5F5F5F; 
+	border-radius: 5.52%;
+	position: absolute;
+}
+
+.boxtitle
+{
+	color: #FFFFFF;
+	font-size: 2.343vw;
+	font-family: papyrus;
+	position: absolute;
+	left: 2%;
+	top: 5%;
+	margin: auto;
+}
+
+.boxcontent
+{
+	color: #FFFFFF;
+	font-size: 0.938vw;
+	position: absolute;
+	left: 2%;
+	top: 14%;
+	margin: auto;
+	letter-spacing: 0.05208vw;
+	font-style: italic;
+}
+
+.boximage
+{
+	position: absolute;
+	right: 28%;
+	bottom: 2%;
+	height: 45%;
+	margin: auto;
+	opacity: 0;
+}
+
+#trig1
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.3%;
+	left: 49.48%;
+	top: 10.44%;
+	transform: rotate(4deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig2
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 57.08%;
+	top: 11.87%;
+	transform: rotate(16deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig3
+{
+	position: absolute;
+	height: 3.30%;
+	width: 8.33%;
+	left: 62.92%;
+	top: 15.05%;
+	transform: rotate(30deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig4
+{
+	position: absolute;
+	height: 4.40%;
+	width: 7.29%;
+	left: 69.79%;
+	top: 19.23%;
+	transform: rotate(40deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig5
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 75.00%;
+	top: 24.18%;
+	transform: rotate(48deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig6
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.29%;
+	left: 78.13%;
+	top: 30.22%;
+	transform: rotate(58deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig7
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.77%;
+	left: 81.25%;
+	top: 38.46%;
+	transform: rotate(74deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig8
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.77%;
+	left: 82.29%;
+	top: 46.70%;
+	transform: rotate(88deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig9
+{
+	position: absolute;
+	height: 3.30%;
+	width: 8.33%;
+	left: 81.25%;
+	top: 54.95%;
+	transform: rotate(98deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig10
+{
+	position: absolute;
+	height: 3.30%;
+	width: 8.33%;
+	left: 78.13%;
+	top: 63.96%;
+	transform: rotate(108deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig11
+{
+	position: absolute;
+	height: 3.30%;
+	width: 5.73%;
+	left: 76.77%;
+	top: 70.55%;
+	transform: rotate(122deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig12
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.29%;
+	left: 71.56%;
+	top: 76.15%;
+	transform: rotate(134deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig13
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.98%;
+	left: 65.83%;
+	top: 80.55%;
+	transform: rotate(152deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig14
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.98%;
+	left: 58.65%;
+	top: 84.62%;
+	transform: rotate(164deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig15
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 52.08%;
+	top: 86.04%;
+	transform: rotate(174deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig16
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 45.00%;
+	top: 86.26%;
+	transform: rotate(4deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig17
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 38.54%;
+	top: 85.49%;
+	transform: rotate(12deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig18
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.29%;
+	left: 30.94%;
+	top: 82.75%;
+	transform: rotate(24deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig19
+{
+	position: absolute;
+	height: 3.30%;
+	width: 8.33%;
+	left: 23.44%;
+	top: 78.57%;
+	transform: rotate(40deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig20
+{
+	position: absolute;
+	height: 3.30%;
+	width: 5.73%;
+	left: 18.85%;
+	top: 72.42%;
+	transform: rotate(52deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig21
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 14.69%;
+	top: 65.05%;
+	transform: rotate(64deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig22
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.29%;
+	left: 11.77%;
+	top: 57.91%;
+	transform: rotate(74deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig23
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.29%;
+	left: 10.94%;
+	top: 50.55%;
+	transform: rotate(86deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig24
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.25%;
+	left: 11.77%;
+	top: 43.19%;
+	transform: rotate(99deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig25
+{
+	position: absolute;
+	height: 3.30%;
+	width: 8.33%;
+	left: 13.02%;
+	top: 34.07%;
+	transform: rotate(108deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig26
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.77%;
+	left: 17.71%;
+	top: 26.15%;
+	transform: rotate(126deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig27
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.77%;
+	left: 22.08%;
+	top: 20.66%;
+	transform: rotate(136deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig28
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.77%;
+	left: 27.60%;
+	top: 15.93%;
+	transform: rotate(152deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig29
+{
+	position: absolute;
+	height: 3.30%;
+	width: 6.77%;
+	left: 33.96%;
+	top: 12.86%;
+	transform: rotate(164deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig30
+{
+	position: absolute;
+	height: 3.30%;
+	width: 7.81%;
+	left: 41.15%;
+	top: 10.99%;
+	transform: rotate(174deg);
+	z-index: 2;
+	cursor: pointer;
+}
+
+#trig32
+{
+	position: absolute;
+	height: 0.769%;
+	width: 0.729%;
+	left: 3.438%;
+	top: 0.879%;
+	z-index: 2;
+	cursor: pointer;
+}
+
+#reset
+{
+	position: absolute;
+	height: 3.30%;
+	width: 3.13%;
+	left: 48.45%;
+	top: 48.45%;
+	z-index: 3;
+	cursor: pointer;
+}
+
+#jointbutt
+{
+	position: absolute;
+	width: 20%;
+	left: 4.17%;
+	top: 87%;
+	z-index: 2;
+	transform: rotate(45deg);
+	cursor: pointer;
+}
+
+#triunebutt
+{
+	position: absolute;
+	width: 12%;
+	left: 77.92%;
+	top: 6%;
+	z-index: 2;
+	transform: rotate(-15deg);
+	cursor: pointer;
+}
+
+#blackdot
+{
+	position: absolute;
+	width: 3.96%;
+	left: 48%;
+	top: 48%;
+	z-index: 2;
+}

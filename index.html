@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Triunes</title>
+	
+	<link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+
+<body>
+<!-- Div that holds the entire webpage -->
+<div>
+	
+	<!-- Triune Area -->
+	<div id="triunearea">
+		<img src="triune_wheel_empty.png" alt="Triune Base" id="triunebase"/>
+		
+		<div>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr1" style="transform: rotate(95deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr2" style="transform: rotate(105deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr3" style="transform: rotate(117deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr4" style="transform: rotate(129deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr5" style="transform: rotate(141deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr6" style="transform: rotate(151.5deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr7" style="transform: rotate(164deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr8" style="transform: rotate(176deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr9" style="transform: rotate(188deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr10" style="transform: rotate(202deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr11" style="transform: rotate(215deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr12" style="transform: rotate(226deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr13" style="transform: rotate(238deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr14" style="transform: rotate(250deg)"/>
+			<img src="white_arrow.png" alt="White Arrow" class="arrow" id="arr15" style="transform: rotate(262.5deg)"/>
+		</div>
+		
+		<div>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri1" style="transform: rotate(5deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri2" style="transform: rotate(16deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri3" style="transform: rotate(28deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri4" style="transform: rotate(40deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri5" style="transform: rotate(52deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri6" style="transform: rotate(64deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri7" style="transform: rotate(76deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri8" style="transform: rotate(88deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri9" style="transform: rotate(100deg)"/>
+			<img src="white_triangle.png" alt="White Triangle" class="triangle" id="tri10" style="transform: rotate(112deg)"/>
+		</div>
+		
+		<!-- The triggers where all of the words are. t1 starts at Speed and moves clockwise around the triunes -->
+		<div id="trig1" onclick="showInfo(1, 1)"></div>
+		<div id="trig2" onclick="showInfo(2, 2)"></div>
+		<div id="trig3" onclick="showInfo(3, 3)"></div>
+		<div id="trig4" onclick="showInfo(4, 4)"></div>
+		<div id="trig5" onclick="showInfo(5, 5)"></div>
+		<div id="trig6" onclick="showInfo(6, 6)"></div>
+		<div id="trig7" onclick="showInfo(7, 7)"></div>
+		<div id="trig8" onclick="showInfo(8, 8)"></div>
+		<div id="trig9" onclick="showInfo(9, 9)"></div>
+		<div id="trig10" onclick="showInfo(10, 10)"></div>
+		<div id="trig11" onclick="showInfo(1, 11)"></div>
+		<div id="trig12" onclick="showInfo(2, 12)"></div>
+		<div id="trig13" onclick="showInfo(3, 13)"></div>
+		<div id="trig14" onclick="showInfo(4, 14)"></div>
+		<div id="trig15" onclick="showInfo(5, 15)"></div>
+		<div id="trig16" onclick="showInfo(6, 1)"></div>
+		<div id="trig17" onclick="showInfo(7, 2)"></div>
+		<div id="trig18" onclick="showInfo(8, 3)"></div>
+		<div id="trig19" onclick="showInfo(9, 4)"></div>
+		<div id="trig20" onclick="showInfo(10, 5)"></div>
+		<div id="trig21" onclick="showInfo(1, 6)"></div>
+		<div id="trig22" onclick="showInfo(2, 7)"></div>
+		<div id="trig23" onclick="showInfo(3, 8)"></div>
+		<div id="trig24" onclick="showInfo(4, 9)"></div>
+		<div id="trig25" onclick="showInfo(5, 10)"></div>
+		<div id="trig26" onclick="showInfo(6, 11)"></div>
+		<div id="trig27" onclick="showInfo(7, 12)"></div>
+		<div id="trig28" onclick="showInfo(8, 13)"></div>
+		<div id="trig29" onclick="showInfo(9, 14)"></div>
+		<div id="trig30" onclick="showInfo(10, 15)"></div>
+		
+		<div id="reset" onclick="resetTri()"></div>
+		
+		<div id="trig32" onclick="startTurbine()"></div>
+		
+		<img src="white_arrow.png" id="jointbutt" onclick="changeType(1)"/>
+		<img src="white_triangle.png" id="triunebutt" onclick="changeType(2)"/>
+		
+		<img src="black_dot.png" id="blackdot"/>
+	</div>
+	
+	<!-- Info Box showing what each triune does -->
+	<div class="boxright">
+		<p class="boxcontent" id="jointtriune" style="top: 2%"></p>
+		<p class="boxtitle" id="jointname"></p>
+		<p class="boxcontent" id="jointinfo"></p>
+		<img class="boximage" id="jointimage"/>
+	</div>
+	
+</div>
+
+	<!-- Scripts Section:
+	gifStart will start the decorative gif on hover
+	gifEnd will hide the decorative gif on unhover
+	 -->
+	<script>
+	var interval;
+	var flip = true;
+	var count = 0;
+	var jointMode = true;
+	
+		function changeType(type)
+		{
+			if(type == 2)
+			{
+				for(var i = 1; i <= 15; i++)
+				{
+					document.getElementById("arr"+i).style.opacity = 0;
+				}
+				
+				for(var i = 1; i <= 10; i++)
+				{
+					document.getElementById("tri"+i).style.opacity = 1;
+				}
+				
+				jointMode = false;
+				resetTri();
+			}
+			else
+			{
+				for(var i = 1; i <= 10; i++)
+				{
+					document.getElementById("tri"+i).style.opacity = 0;
+				}
+				
+				for(var i = 1; i <= 15; i++)
+				{
+					document.getElementById("arr"+i).style.opacity = 1;
+				}
+				
+				jointMode = true;
+				resetTri();
+			}
+		}
+	
+		function showInfo(triNum, arrNum)
+		{
+			console.log("trigger click");
+			
+			if(jointMode)
+			{
+				document.getElementById("arr"+arrNum).style.opacity = 1;
+			
+				for(var i = 1; i <= 15; i++)
+				{
+					if(i != arrNum)
+					{
+						document.getElementById("arr"+i).style.opacity = 0;
+					}
+				}
+				
+				parseIdToText(arrNum);
+			}
+			else
+			{
+				document.getElementById("tri"+triNum).style.opacity = 1;
+			
+				for(var i = 1; i <= 10; i++)
+				{
+					if(i != triNum)
+					{
+						document.getElementById("tri"+i).style.opacity = 0;
+					}
+				}
+				
+				parseIdToText(triNum);
+			}
+		}
+		
+		function resetTri()
+		{
+			console.log("reset");
+			
+			if(jointMode)
+			{
+				for(var i = 1; i <= 15; i++)
+				{
+					document.getElementById("arr"+i).style.opacity = 1;
+				}
+				
+				document.getElementById("arr1").style.transform = "rotate(95deg)";
+				document.getElementById("arr2").style.transform = "rotate(105deg)";
+				document.getElementById("arr3").style.transform = "rotate(117deg)";
+				document.getElementById("arr4").style.transform = "rotate(129deg)";
+				document.getElementById("arr5").style.transform = "rotate(141deg)";
+				document.getElementById("arr6").style.transform = "rotate(151.5deg)";
+				document.getElementById("arr7").style.transform = "rotate(164deg)";
+				document.getElementById("arr8").style.transform = "rotate(176deg)";
+				document.getElementById("arr9").style.transform = "rotate(188deg)";
+				document.getElementById("arr10").style.transform = "rotate(202deg)";
+				document.getElementById("arr11").style.transform = "rotate(215deg)";
+				document.getElementById("arr12").style.transform = "rotate(226deg)";
+				document.getElementById("arr13").style.transform = "rotate(238deg)";
+				document.getElementById("arr14").style.transform = "rotate(250deg)";
+				document.getElementById("arr15").style.transform = "rotate(262.5deg)";
+			}
+			else
+			{
+				for(var i = 1; i <= 10; i++)
+				{
+					document.getElementById("tri"+i).style.opacity = 1;
+				}
+				
+				document.getElementById("tri1").style.transform = "rotate(5deg)";
+				document.getElementById("tri2").style.transform = "rotate(16deg)";
+				document.getElementById("tri3").style.transform = "rotate(28deg)";
+				document.getElementById("tri4").style.transform = "rotate(40deg)";
+				document.getElementById("tri5").style.transform = "rotate(52deg)";
+				document.getElementById("tri6").style.transform = "rotate(64deg)";
+				document.getElementById("tri7").style.transform = "rotate(76deg)";
+				document.getElementById("tri8").style.transform = "rotate(88deg)";
+				document.getElementById("tri9").style.transform = "rotate(100deg)";
+				document.getElementById("tri10").style.transform = "rotate(112deg)";
+			}
+
+			document.getElementById("jointtriune").innerHTML = "";
+			document.getElementById("jointname").innerHTML = "";
+			document.getElementById("jointinfo").innerHTML = "";
+			document.getElementById("jointimage").style.opacity = 0;
+		}
+		
+		function parseIdToText(triNum)
+		{
+			document.getElementById("jointimage").style.opacity = 1;
+			
+			if(jointMode)
+			{
+				switch(triNum)
+				{
+					case 1:
+						document.getElementById("jointtriune").innerHTML = "Speedster/Valkyrie";
+						document.getElementById("jointname").innerHTML = "Infinite Velocity";
+						document.getElementById("jointinfo").innerHTML = "Loop around the earth multiple times at breakneck speed, then crash into the enemy. Roll dice. If you roll higher than or equal to the halfway number for each die, deal 40 damage to an enemy. D20>D18>D12>D10>D6>D4<br\>COOLDOWN: 9 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "SpeedsterValkyrie.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					case 2:
+						document.getElementById("jointtriune").innerHTML = "Metamorph/Elemental";
+						document.getElementById("jointname").innerHTML = "Avatar";
+						document.getElementById("jointinfo").innerHTML = "In tune with the elements. Jointing players become infused with the 4 elements for 6 Turns. <br\>Aspect of fire - All attacks have 20 bonus damage. <br\><br\>Aspect of water - Damage to one player is evenly distributed between the joined players.  <br\><br\>Aspect of wind - Basic attacks may be doublecast. <br\><br\>Aspect of earth - All damage to you is reduced by 35%.<br\>COOLDOWN: 12 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.085vw";
+						document.getElementById("jointimage").src = "MetamorphElemental.png";
+						document.getElementById("jointimage").style.right = "32%";
+						break;
+					case 3:
+						document.getElementById("jointtriune").innerHTML = "Angelic/Magus";
+						document.getElementById("jointname").innerHTML = "Smite";
+						document.getElementById("jointinfo").innerHTML = "Bring down the power of the heavens. Flip a coin. If the coin is heads, roll 10 D20 for damage to a target enemy. If the coin is tails, deal 200 damage.<br\>COOLDOWN: 7 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "AngelicMagus.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					case 4:
+						document.getElementById("jointtriune").innerHTML = "Dragon/Avian";
+						document.getElementById("jointname").innerHTML = "Airborne";
+						document.getElementById("jointinfo").innerHTML = "Show the battlefield the power of arial supremacy.  Roll 10d10! For damage to a target enemy and jointing players become untargetable for 2 turns. Jointing players may be used as wildcard archetypes for any joint ability cast hereafter.<br\>COOLDOWN: 5 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "DragonAvian.png";
+						document.getElementById("jointimage").style.right = "20%";
+						break;
+					case 5:
+						document.getElementById("jointtriune").innerHTML = "Engineer/Specialist";
+						document.getElementById("jointname").innerHTML = "Tactical Supremacy";
+						document.getElementById("jointinfo").innerHTML = "Amplify all healing, field effects, buffs, negates, summons and cleanses the jointing players would do for 8 Turns by 50%.<br\>COOLDOWN: 15 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "EngineerSpecialist.png";
+						document.getElementById("jointimage").style.right = "32%";
+						break;
+					case 6:
+						document.getElementById("jointtriune").innerHTML = "Vagabond/Rogue";
+						document.getElementById("jointname").innerHTML = "Thievery Corporation";
+						document.getElementById("jointinfo").innerHTML = "Steal the target's 2nd ability. They can no longer use this ability and it is added to both jointing players cards. You cannot steal from the same entity again.<br\>COOLDOWN: 6 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "VagabondRogue.png";
+						document.getElementById("jointimage").style.right = "31%";
+						break;
+					case 7:
+						document.getElementById("jointtriune").innerHTML = "Spirit/Demigod";
+						document.getElementById("jointname").innerHTML = "Hand of Osiris";
+						document.getElementById("jointinfo").innerHTML = "Invoke the power of Osiris! Target an entity, dead or living.<br\><br\>If you target a dead ally, resurrect them with 45% HP and give them a permanent 10% damage boost. This player cannot be resurrected by Hand of Osiris again during this fight.<br\><br\>If you target a dead enemy, revive them with 25% HP and place a curse debuff on them. This curse allows the jointing Spirit player to puppeteer that cursed player. This curse cannot be cleansed or purified, and in the event of death, cannot be revived again.<br\><br\>If you target a living enemy, cripple their 3rd ability for 7 Turns.<br\><br\>If you target a living ally, cut their cooldown timers by 1/2<br\>COOLDOWN: 11 Turns";
+						document.getElementById("jointinfo").style.fontSize = "0.950vw";
+						document.getElementById("jointimage").src = "SpiritDemigod.png";
+						document.getElementById("jointimage").style.right = "40%";
+						break;
+					case 8:
+						document.getElementById("jointtriune").innerHTML = "Cryptid/Aquatic";
+						document.getElementById("jointname").innerHTML = "Hydra";
+						document.getElementById("jointinfo").innerHTML = "Summon a hydra to the battlefield. The hydra becomes the sole target of all attacks while it or its children are alive. Players passively heal for 15 HP every turn while a hydra is active, but cannot take a turn. <br\><br\>Hydra HP: 200 <br\>Lacerate - Deal 10 D8 damage to a target enemy. <br\>Rebirth (Passive) - When this entity dies, create 2 lesser hydras. <br\><br\>Lesser Hydra: 100 <br\>Eviscerate - Deal 8 D8 damage to a target enemy. <br\>Rebirth (Passive) - When this entity dies, create 2 Hydra Whelps. <br\><br\>Hydra Whelp HP: 50 <br\>Gnaw - Deal 4 d5 damage to a target enemy.<br\>Afterbirth (Passive) - Whelp detonates on death, dealing 5 damage to all players.<br\>COOLDOWN: 16 Turns";
+						document.getElementById("jointinfo").style.fontSize = "0.833vw";
+						document.getElementById("jointimage").src = "CryptidAquatic.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					case 9:
+						document.getElementById("jointtriune").innerHTML = "King/Queen";
+						document.getElementById("jointname").innerHTML = "Sovereign";
+						document.getElementById("jointinfo").innerHTML = "For 5 Turns, all buffs, positive markers and damage modifiers that would be applied to any player is applied to the jointing players instead with double effectiveness. All negative status effects are purified for this duration.<br\>COOLDOWN: 10 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "KingQueen.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					case 10:
+						document.getElementById("jointtriune").innerHTML = "Human/Soldier";
+						document.getElementById("jointname").innerHTML = "Militia";
+						document.getElementById("jointinfo").innerHTML = "Both jointing players gain access to each other's card abilities. If cast again, basic attacks may be triple cast.<br\>COOLDOWN: 9 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "HumanSoldier.png";
+						document.getElementById("jointimage").style.right = "32%";
+						break;
+					case 11:
+						document.getElementById("jointtriune").innerHTML = "Pyromancer/Cryomancer";
+						document.getElementById("jointname").innerHTML = "Frostburn";
+						document.getElementById("jointinfo").innerHTML = "Perfectly fuse the powers of ice and fire! The enemy is set ablaze and frozen at the same time. For the next 5 turns, every time they attack, they gain a Frost stack and every time they are hit with damage, they gain a Burn stack. Their damage deals 15% less damage for each Frost stack and at the start of their next turn, they take 6 damage each Blaze stack. All stacks disperse at the end of this duration.<br\>COOLDOWN: 12 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "PyromancerCryomancer.png";
+						document.getElementById("jointimage").style.right = "21%";
+						break;
+					case 12:
+						document.getElementById("jointtriune").innerHTML = "Mage/Warrior";
+						document.getElementById("jointname").innerHTML = "Arsenal of Kai";
+						document.getElementById("jointinfo").innerHTML = "Endow each other with the power within. Each jointing player's basic attacks effectiveness and status effects are increased by 150% for 7 turns. If a player would die while under the influence of this effect, resurrect them with 20% of their max HP and give them the ability to use the murderer's 4th ability for 4 turns.<br\>COOLDOWN: 16 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "MageWarrior.png";
+						document.getElementById("jointimage").style.right = "35%";
+						break;
+					case 13:
+						document.getElementById("jointtriune").innerHTML = "Royal/Knight";
+						document.getElementById("jointname").innerHTML = "Imperial Legion";
+						document.getElementById("jointinfo").innerHTML = "Summon 10 imperial knights to the battlefield.  <br\><br\>Knight HP: 35 <br\>Slash - Roll 4 D3 for damage. <br\><br\>Legion - Take to the front lines and intercept 50% of all incoming damage. This effect stacks per knight.<br\>COOLDOWN: 15 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "RoyalKnight.png";
+						document.getElementById("jointimage").style.right = "3%";
+						break;
+					case 14:
+						document.getElementById("jointtriune").innerHTML = "Beast/Anthro-Beast";
+						document.getElementById("jointname").innerHTML = "Call of Gaia";
+						document.getElementById("jointinfo").innerHTML = "Mother Earth comes to your aid. All allies feel invigorated, healing for 25% their max HP and gaining a 50% decrease to incoming damage for the next 3 hits taken. This joint is usable only once.<br\>COOLDOWN: 5 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "BeastAnthro-Beast.png";
+						document.getElementById("jointimage").style.right = "32%";
+						break;
+					case 15:
+						document.getElementById("jointtriune").innerHTML = "Bard/Dancer";
+						document.getElementById("jointname").innerHTML = "Concert of Astra";
+						document.getElementById("jointinfo").innerHTML = "Set a field effect that disperses all negative debuffs or markers by 50% to all players. If this would be cast again, no negative debuffs or markers can be applied to anyone for the rest of the fight.<br\>COOLDOWN: 7 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "BardDancer.png";
+						document.getElementById("jointimage").style.right = "26%";
+						break;
+					default:
+						break;
+				}
+			}
+			else
+			{
+				switch(triNum)
+				{
+					case 1:
+						document.getElementById("jointtriune").innerHTML = "Speedster/Cryomancer/Vagabond";
+						document.getElementById("jointname").innerHTML = "Jotunheimr";
+						document.getElementById("jointinfo").innerHTML = "Bring about a new ice age. Set a permanent field effect that can never be cleansed. Allied players may attack twice per turn, but at 75% effectiveness for all abilities. On cast, heal entire party for 5 D10.<br\>COOLDOWN: 8 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "SpeedsterCryomancerVagabond.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					case 2:
+						document.getElementById("jointtriune").innerHTML = "Metamorph/Warrior/Spirit";
+						document.getElementById("jointname").innerHTML = "Living Armor";
+						document.getElementById("jointinfo").innerHTML = "The power of the ether flows. Jointing players gain a set of sentient armor for 6 Turns. All damage that would be received by direct attacks is reduced by 15%. Duplicate that ability as a 1 off and add it to your arsenal. If you duplicate an ability twice, you keep it permanently.<br\>COOLDOWN: 10 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.563vw";
+						document.getElementById("jointimage").src = "MetamorphWarriorSpirit.png";
+						document.getElementById("jointimage").style.right = "33%";
+						
+						break;
+					case 3:
+						document.getElementById("jointtriune").innerHTML = "Angelic/Cryptid/Knight";
+						document.getElementById("jointname").innerHTML = "Demon Knight";
+						document.getElementById("jointinfo").innerHTML = "Summon a demon entity to the battlefield to fight for your team. <br\><br\><i>Demon HP: 900 <br\>Hell Blade - Lacerate an enemy with a sword from hell. Roll 6 d12 for damage to a target entity. <br\><br\>Incineration - throw a fireball at an enemy. Deal 70 damage to a target enemy COOLDOWN: 2 Turns <br\><br\>Dominator - Demon becomes the sole target of all direct attacks for 5 Turns. At the end of this cycle, demon detonates dealing 50 damage to all enemies and reducing their next moves effectiveness by 95%. Demon is killed from this effect.<br\>COOLDOWN: 13 Turns</i>";
+						document.getElementById("jointinfo").style.fontSize = "0.938vw";
+						document.getElementById("jointimage").src = "AngelicCyrptidKnight.png";
+						document.getElementById("jointimage").style.right = "26%";
+						break;
+					case 4:
+						document.getElementById("jointtriune").innerHTML = "Avian/King/Anthro-Beast";
+						document.getElementById("jointname").innerHTML = "Risen";
+						document.getElementById("jointinfo").innerHTML = "Jointing players gain flight for 7 turns. Avians and Angels gain 20% more damage for the duration of the fight.<br\>COOLDOWN: 15 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.563vw";
+						document.getElementById("jointimage").src = "AvianKingAnthro-Beast.png";
+						document.getElementById("jointimage").style.right = "32%";
+						break;
+					case 5:
+						document.getElementById("jointtriune").innerHTML = "Specialist/Human/Bard";
+						document.getElementById("jointname").innerHTML = "Song of Life";
+						document.getElementById("jointinfo").innerHTML = "Jointing players are healed to full HP and gain a 20% attack boost for the rest of the fight.<br\>COOLDOWN: 17 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.563vw";
+						document.getElementById("jointimage").src = "SpecialistHumanBard.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					case 6:
+						document.getElementById("jointtriune").innerHTML = "Rogue/Pyro/Valkyrie";
+						document.getElementById("jointname").innerHTML = "Revenant of Sol";
+						document.getElementById("jointinfo").innerHTML = "Praise the sun. Set a field effect that lasts for 8 Turns. Each team must choose 1 player from their side to take a turn. All other players must skip. If more than one player would take an action, that team receives 3000 true damage divided evenly among all players.<br\>COOLDOWN: 13 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.563vw";
+						document.getElementById("jointimage").src = "RoguePyroValkyrie.png";
+						document.getElementById("jointimage").style.right = "32%";
+						break;
+					case 7:
+						document.getElementById("jointtriune").innerHTML = "Demigod/Mage/Elemental";
+						document.getElementById("jointname").innerHTML = "Divine Resonance";
+						document.getElementById("jointinfo").innerHTML = "You may use any Triune or joint ability for 50% of its effectiveness, and with a 50% cooldown reduction.";
+						document.getElementById("jointinfo").style.fontSize = "1.563vw";
+						document.getElementById("jointimage").src = "DemigodMageElemental.png";
+						document.getElementById("jointimage").style.right = "30%";
+						break;
+					case 8:
+						document.getElementById("jointtriune").innerHTML = "Aquatic/Royal/Magus";
+						document.getElementById("jointname").innerHTML = "Leviathan";
+						document.getElementById("jointinfo").innerHTML = "Summon a giant Leviathan that obeys your command.<i><br\><br\>Leviathan HP: 3000 <br\>Atlantis' Fortifications - Regurgitate pieces of Atlantis to the battlefield. Roll 1d3 for each allied player. If 1, the player has 20% increased damage on their next attack. If 2, the player gains a medium shield. If 3, they deal 40 bonus damage on their next attack. <br\><br\>Whalesong - Reduce all damage that would be dealt to the allied team by 30% for 1 attack. Purify negative effects across the party by 1/2. <br\><br\>Apocalypse - This ability can only be used 10 turns after the Leviathan arrives, and every 10 turns thereafter. Deal 1d2000 damage to a random enemy.<br\><br\>Guard (Passive) - Intercept 30% of all damage to the allied team<br\>COOLDOWN: 18 Turns";
+						document.getElementById("jointinfo").style.fontSize = "0.938vw";
+						document.getElementById("jointimage").src = "AquaticRoyalMagus.png";
+						document.getElementById("jointimage").style.right = "4%";
+						break;
+					case 9:
+						document.getElementById("jointtriune").innerHTML = "Queen/Beast/Dragon";
+						document.getElementById("jointname").innerHTML = "Fantasia";
+						document.getElementById("jointinfo").innerHTML = "Dreams are what you make them to be. All jointing players gain access to each other's card abilities for 5 turns. Basic and secondary attacks may be fused together into a single move per player for this duration.<br\>COOLDOWN: 10 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.563vw";
+						document.getElementById("jointimage").src = "QueenBeastDragon.png";
+						document.getElementById("jointimage").style.right = "40%";
+						break;
+					case 10:
+						document.getElementById("jointtriune").innerHTML = "Dancer/Soldier/Engineer";
+						document.getElementById("jointname").innerHTML = "Dance of War";
+						document.getElementById("jointinfo").innerHTML = "Follow the rhythm of gunfire. For the next 6 turns, joining players flip coins when they would be attacked, or receive damage of any kind from any source. If the coin is tails, take the damage with a 30% reduction. No other reductions can be applied during DoW. If heads, evade the damage and reflect it back at the source, or piloting player.<br\>COOLDOWN: 12 Turns";
+						document.getElementById("jointinfo").style.fontSize = "1.354vw";
+						document.getElementById("jointimage").src = "DancerSoldierEngineer.png";
+						document.getElementById("jointimage").style.right = "28%";
+						break;
+					default:
+						break;
+				}
+			}
+		}
+		
+		function startTurbine()
+		{
+			if(flip)
+			{
+				interval = setInterval(turbine, 60);
+				flip = false;
+			}
+			else
+			{
+				clearInterval(interval);
+				flip = true;
+			}
+		}
+		
+		function turbine()
+		{
+			<!-- count = count + 1;
+			count = 2;
+			
+			if(jointMode)
+			{
+				for(var i = 1; i <= 15; i++)
+				{
+					<!-- count = count + (Math.floor(Math.random() * Math.floor(15)));
+					<!-- count = (Math.floor(Math.random() * Math.floor(15)));
+					var rotation = count + getCurrentRotationFixed("arr"+i);
+					document.getElementById("arr"+i).style.transform = "rotate("+rotation+"deg)";
+				}
+			}
+			else
+			{
+				for(var i = 1; i <= 10; i++)
+				{
+					<!-- count = count + (Math.floor(Math.random() * Math.floor(15)));
+					<!-- count = (Math.floor(Math.random() * Math.floor(15)));
+					var rotation = count + getCurrentRotationFixed("tri"+i);
+					document.getElementById("tri"+i).style.transform = "rotate("+rotation+"deg)";
+				}
+			}
+		}
+		
+		function getCurrentRotationFixed(elid) 
+		{
+		  var el = document.getElementById(elid);
+		  var st = window.getComputedStyle(el, null);
+		  var tr = st.getPropertyValue("-webkit-transform") ||
+			   st.getPropertyValue("-moz-transform") ||
+			   st.getPropertyValue("-ms-transform") ||
+			   st.getPropertyValue("-o-transform") ||
+			   st.getPropertyValue("transform") ||
+			   "fail...";
+
+		  if( tr !== "none") {
+			console.log('Matrix: ' + tr);
+
+			var values = tr.split('(')[1];
+			  values = values.split(')')[0];
+			  values = values.split(',');
+			var a = values[0];
+			var b = values[1];
+			var c = values[2];
+			var d = values[3];
+
+			var scale = Math.sqrt(a*a + b*b);
+
+			// First option, don't check for negative result
+			// Second, check for the negative result
+			/** /
+			var radians = Math.atan2(b, a);
+			var angle = Math.round( radians * (180/Math.PI));
+			/*/
+			var radians = Math.atan2(b, a);
+			if ( radians < 0 ) {
+			  radians += (2 * Math.PI);
+			}
+			var angle = Math.round( radians * (180/Math.PI));
+			/**/
+			
+		  } else {
+			var angle = 0;
+		  }
+
+		  return angle;
+		}
+	</script>
+</body>
+
+</html>
