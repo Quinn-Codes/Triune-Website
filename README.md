@@ -23,7 +23,7 @@ Each player had their own set of skills like this. Also, each player belonged to
 There are two different types of team-up skills. The first is a 'joint' skill performed by two players. By clicking each class on the circle, an arrow will appear that points to two different classes, each on opposite ends of the circle. Those classes' corresponding skill will appear on the right. In the example with Bianca, her Angelic class can team up with anyone in the Magus class to perform the ability 'Smite'.
 ![jointskills](/Assets/teamup.png)
 
-The other type of team-up skill is a 'triune' skill performed by 3 players. In Bianca's case, her Angelic type can team up with a Cryptid and a Knight to summon a Demon Knight.
+The other type of team-up skill is a 'triune' skill performed by 3 players. Triunes are accessed by clicking on the triangle above the circle. In Bianca's case, her Angelic type can team up with a Cryptid and a Knight to summon a Demon Knight.
 ![triuneskills](/Assets/teamup_triune.png)
 
 This circle of skills was built with the intention of making interesting pairings. For example, Cryomancer and Pyromancer can team up. King and Queen can team up. The skill created from this teamup considers the themes of each class. For example the triune for Dancer/Soldier/Engineer is the Dance of War skill.
